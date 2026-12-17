@@ -1,7 +1,7 @@
 ### platform-mruby
 
 `platform-mruby` is a build and packaging repo for a customized mruby distribution used by
-[`Platform`]().
+[`Platform`](https://github.com/ralph-builds-exe/Platform).
 
 ### What it does?
 
